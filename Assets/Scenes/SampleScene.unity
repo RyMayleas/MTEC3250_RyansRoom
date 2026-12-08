@@ -1915,6 +1915,7 @@ GameObject:
   - component: {fileID: 2089297581}
   - component: {fileID: 2089297585}
   - component: {fileID: 2089297586}
+  - component: {fileID: 2089297587}
   m_Layer: 0
   m_Name: TV
   m_TagString: Untagged
@@ -2150,6 +2151,19 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 7240493346068470835, guid: 420465c984babae4eac170a863e0465a, type: 3}
+--- !u!114 &2089297587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2089297580}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6cfd15a1d1e729d42ab93ed309a34e3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TV
+  rend: {fileID: 2089297582}
 --- !u!33 &403652632631834531
 MeshFilter:
   m_ObjectHideFlags: 0
